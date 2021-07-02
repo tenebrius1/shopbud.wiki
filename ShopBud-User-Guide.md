@@ -82,7 +82,7 @@ Any changes made to this page (i.e adding new item, editing items or deleting it
 
 When you click on the _Deliveries_ link in the navbar, you will be redirected the the Delivery Tracker page. The item name, tracking number, courier, current delivery status and latest time updated of all deliveries currently being tracked by the user will be presented in a clear table format, providing users only with the most relevant and important information such as the current delivery status and the time at which the status have been updated. The table can also be easily sorted according to certain fields by clicking on the relevant headers to be sorted by. Clicking multiple times on the same header will alternate between ascending and descending order.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625144182/delivery_table_alqab9.png" width=60% alt="delivery table" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625144182/screenshots/delivery_table_alqab9.png" width=60% alt="delivery table" /></p>
 
 To add a new delivery to be tracked, simply click on the plus icon (<img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625134855/screenshots/plus-square_ysbpdg.svg" width=15 />). A pop out form will appear prompting you to key in the item name, tracking number and a drop-down where you can select the courier your package is delivered by. Once you have confirmed the details, just click on the *Add* button and it will be saved as a new entry.
 
