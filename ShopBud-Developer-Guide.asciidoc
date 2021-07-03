@@ -1,0 +1,58 @@
+= ShopBud Developer Guide
+:toc:
+:sectnums:
+:imagesdir: images
+:xrefstyle: full
+:icons: font
+:experimental:
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:warning-caption: :warning:
+endif::[]
+
+== Setting up
+
+=== Prerequisites
+
+. Python `3.9.x`
+. Visual Studio Code
+
+NOTE: You can download VSCode https://code.visualstudio.com/[here] and the latest version of python https://www.python.org/[here].
+
+=== Extensions for VSCode (Recommended)
+
+These are some of the extensions that we have used to assist us during our development process:
+
+. Auto Close Tag
+. Auto Rename Tag
+. Django
+. HTML CSS Support
+. Prettier
+
+=== Setting up the project in your computer
+
+. Go to https://github.com/tenebrius1/shopbud, click on the green _Code_ button and copy the HTTPS link.
+. Open a new VSCode instance, go to the source control tab (kbd:[Ctrl+Shift+G]) and click _Clone Repository_.
+. Paste the link you copied and hit Enter.
+. Create a new virtual environment by typing `$ python -m venv venv`. This will create a directory called venv inside your project directory.
+. Activate your virtual environment by typing `$ source venv/bin/activate` for mac users or `$ venv/Scripts/Activate` for windows users. 
+. Install the required dependencies by typing `$ pip install -r requirements.txt`.
++
+NOTE: You can view our complete tech stack https://docs.google.com/document/d/1l4UlsGf9LmCwoKB5_YWZ3GzQotKH8sjJPMXLMt3Rzsw/edit[here] to see what each of the dependency do.
+. Set up the environment variables by following the instructions <<Setting-Env, here>>.
+. To verify that you have installed the dependencies correctly, type `$ python manage.py runserver`. The output should be something like this: 
++
+image::runserver.png[runserver screenshot]
+. Open a browser and type http://127.0.0.1:8000 or localhost:8000 to access the development server.
+
+[[Setting-Env]]
+=== Setting up Environment Variables
+
+. In your project directory, find a file named .env.example and rename it to .env
+. Under Django configs, set `SECRET_KEY` to be your own secret key, set `DEBUG` to be `True` so that you can see debug messages while developing and `ALLOWED_HOSTS` to be `['*']`.
++
+WARNING: Please remember to have a separate environment setting for your production server whereby `DEBUG` is set to `False` and `ALLOWED_HOSTS` is configured to only contain trusted hosts!
+. To get a PostgreSQL server, you can either use a local postgres server or provision a cloud server yourself. We opted to to provision a cloud server using https://www.heroku.com/[Heroku] for free. Once you have a postgres server running simply fill in `DATABASE_URL` with the URL of your server.
+
+NOTE: These are the important environment variables that you must set before running the development server. There are are few more environment variables that you would be required to configure for the APIs that we are using to work.
