@@ -1,5 +1,3 @@
-# ShopBud User Guide
-
 * [ShopBud User Guide](#shopbud-user-guide)
   * [Note](#note)
   * [What is ShopBud?](#what-is-shopbud)
@@ -56,11 +54,11 @@ The _Expenses_ card shows a doughnut chart generated from all expense entered in
 
 The _Delivery Tracker_ card shows all the deliveries that are currently being tracked by the user along with important information such as the delivery status and the time updated. The status are color coded whereby _Pending_ will have a color of <span style='color:#6c757d'>grey</span>, _Transit_ and _Pickup_ will both have a color of <span style='color:#ffc107'>yellow</span> and _Delivered_ will have a color of <span style='color:#198754'>green</span>.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625129510/screenshots/delivery_dashboard_kq49cj.png" width=60% alt="deliveries card" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625129510/screenshots/delivery_dashboard_kq49cj.png" width=75% alt="deliveries card" /></p>
 
 The _ShipTogether_ card shows all groups that the user has joined in our _ShipTogether_ feature and they can easily access the groups from the dashboard by clicking on the corresponding group name. It also shows the current status of the group for users to easily see whether the groups are locked or unlocked.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625129816/screenshots/shiptogether_dashboard_xvnibg.png" width=60% alt="shiptogether card" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625129816/screenshots/shiptogether_dashboard_xvnibg.png" width=75% alt="shiptogether card" /></p>
 
 > ***NOTE:*** An alternative method of accessing the different features is to click on the headers of the corresponding cards.
 
@@ -70,11 +68,11 @@ The _ShipTogether_ card shows all groups that the user has joined in our _ShipTo
 
 In the _Transaction_ page, you will be greeted with the same doughnut chart shown on the dashboard on the left half of the page. On the other half, you will find the detailed breakdown of all your expenses with information such as the item bought, date of purchase, platform at which the purchase was made and the price of the item purchase. You can sort the table according to the relevant fields by clicking on the header (for e.g if you want to sort by price, simply click on the table header _Price_). Clicking multiple times on the same header will alternate between ascending and descending order.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625131403/screenshots/detailed_expenses_ct3ihn.png" width=60% alt="detailed expenses" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625131403/screenshots/detailed_expenses_ct3ihn.png" width=75% alt="detailed expenses" /></p>
 
 To add a new transaction, simply click on the plus icon (<img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625134855/screenshots/plus-square_ysbpdg.svg" width=15 />). Key in the relevant details in the form that pops out and click on add item.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625134118/screenshots/add_item_mzzelr.png" width=25% alt="add new entry" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625134118/screenshots/add_item_mzzelr.png" width=40% alt="add new entry" /></p>
 
 If you made any mistakes when entering the details, you can click on the edit icon (<img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625134855/screenshots/edit_aftw6e.svg" width=15 />) to change any of the details. Once you have done editing, clicking on the check icon (<img src='https://res.cloudinary.com/dgfzlpuds/image/upload/v1625142006/screenshots/checkbox-line_iisybu.svg' />) will save any changes made while clicking on the cross icon (<img src='https://res.cloudinary.com/dgfzlpuds/image/upload/v1625142200/screenshots/x-square_gd45ox.svg' />) will cancel the edit action. You can also delete any entry by clicking on the trash bin icon (<img src='https://res.cloudinary.com/dgfzlpuds/image/upload/v1625142315/screenshots/trash-2_gqlokf.svg' />)
 
@@ -84,19 +82,19 @@ Any changes made (i.e adding new item, editing items or deleting items) will tri
 
 When you click on the _Deliveries_ link in the navbar, you will be redirected the the Delivery Tracker page. The item name, tracking number, courier, current delivery status and latest date-time updated of all deliveries currently being tracked by the user will be presented in a clear table format, providing users only with the most relevant and important information. The table can also be easily sorted according to certain fields by clicking on the relevant headers to be sorted by. Clicking multiple times on the same header will alternate between ascending and descending order.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625144182/delivery_table_alqab9.png" width=60% alt="delivery table" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625144182/screenshots/delivery_table_alqab9.png" width=75% alt="delivery table" /></p>
 
 To add a new delivery to be tracked, simply click on the plus icon (<img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625134855/screenshots/plus-square_ysbpdg.svg" width=15 />). A form will appear prompting you to key in the item name, tracking number and a drop-down menu, where you can select the courier service your package is using. Once you have confirmed the details, just click on the *Add* button and it will be saved as a new entry.
 
 > ***NOTE:*** As much as we would love to let users input any couriers they like, there are some restrictions due to certain limitations linked to the API we are using. The options that we have made available are tested and verified by us. We have chosen some of the more popular couriers that are widely used locally (Singapore) but if there are any courier that we are unaware of and you think we should add them do let us know! If possible do provide us with the tracking number as well so we can test whether our API actually supports it before integrating it in our app.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625145254/screenshots/add_delivery_glbhbf.png" width=25% alt="add delivery" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625145254/screenshots/add_delivery_glbhbf.png" width=40% alt="add delivery" /></p>
 
 You can delete an entry by simply clicking on the trash bin icon (<img src='https://res.cloudinary.com/dgfzlpuds/image/upload/v1625142315/screenshots/trash-2_gqlokf.svg' />).
 
 If you would like to see a more detailed breakdown of your delivery, you can enter your tracking number in the search bar below the table and click on the _Track_ button. This will display the step by step delivery route took by your parcel in a format that most official courier package tracking app will also likely provide. If you would wish to view the detailed breakdown of another order, click on the _Track another order_ link at the bottom and input a new tracking number. However, do note that this feature will **only work after you have added a valid entry as described above.**
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625146058/screenshots/detailed_delivery_ro9jos.png" width=45% alt="detailed delivery tracking" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625146058/screenshots/detailed_delivery_ro9jos.png" width=55% alt="detailed delivery tracking" /></p>
 
 ### ShipTogether
 
@@ -110,7 +108,7 @@ When you click on the _ShipTogether_ link in the navbar, you will be directed to
 
 My Groups tab will show the user all the groups that he have created or joined. For this tab, only the group names will be visible to the user.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625155899/screenshots/group_tab_enh7or.png" width=60% alt="groups tab" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625155899/screenshots/group_tab_enh7or.png" width=75% alt="groups tab" /></p>
 
 If users do not find any suitable groups to join, they can create their own group by clicking on the plus icon (<img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625134855/screenshots/plus-square_ysbpdg.svg" width=15 />). A form will pop out prompting user to enter relevant details about the new group.
 
@@ -128,25 +126,25 @@ Elaboration on some of the fields in the form:
 
 The following image will show you what a valid form should look like:
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625157186/screenshots/create_new_group_form_wuzefc.png" width=40% alt="create new group form" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625157186/screenshots/create_new_group_form_wuzefc.png" width=50% alt="create new group form" /></p>
 
 ___
 
 **ShipTogether: Groups**
 
-Users can enter and view any group by clicking on the group they wish the view/join. They will be redirected to the group's main page. In this page, users will be able to find relevant information on the group such as the store the group is ordering from, location of meetup, the current estimated shipping fee per member and the amount to free shipping (if available). Users will also be able to see who else are in the group and what others are buying from the store. 
+Users can enter and view any group by clicking on the group they wish the view/join. They will be redirected to the group's main page. In this page, users will be able to find relevant information on the group such as the store the group is ordering from, location of meetup, the current estimated shipping fee per member and the amount to free shipping (if available). Users will also be able to see who else are in the group and what others are buying from the store.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625203092/screenshots/group_main_page_jrza7f.png" width=60% alt="group info" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625203092/screenshots/group_main_page_jrza7f.png" width=75% alt="group info" /></p>
 
 **Adding items to be purchased**
 
 If you are the a member of the group, you can add items by clicking on the plus icon (<img src='https://res.cloudinary.com/dgfzlpuds/image/upload/v1625134855/screenshots/plus-square_ysbpdg.svg' />) which will appear on the top right of the card labelled *Items*. A form will pop out where you can input the relevant details of the item you would wish to order from the shop of interest. After which, click on *Add item_* and it will be displayed on the table. A valid input will look something like this:
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625204960/screenshots/add_item_form_wnqshs.png" width=25% alt="add item form" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625204960/screenshots/add_item_form_wnqshs.png" width=40% alt="add item form" /></p>
 
 Once a valid item has been added, the amount to free shipping (if available) and shipping fee per member will be automatically recalculated. If the total amount is still not enough for free shipping, then the amount to free shipping will reflect how much is still needed after the new item is added. However if the free shipping amount has been hit, then both the shipping fee per member and the amount the free shipping will show $0.00.
 
-Users also have the option to delete items that they added by clicking on the trash bin icon (<img src='https://res.cloudinary.com/dgfzlpuds/image/upload/v1625142315/screenshots/trash-2_gqlokf.svg' />). 
+Users also have the option to delete items that they added by clicking on the trash bin icon (<img src='https://res.cloudinary.com/dgfzlpuds/image/upload/v1625142315/screenshots/trash-2_gqlokf.svg' />).
 > ***NOTE:*** Users are only allowed to delete items that they have added and will not be able to modify other members' entries.
 
 Additionally, all members of the group can access the item link by clicking on the item name. Doing so will redirect users to the item product page on the store itself.
@@ -155,7 +153,7 @@ Additionally, all members of the group can access the item link by clicking on t
 
 Each group has its own Disqus section, where members of the group can discuss and send updates if necessary. Before leaving a comment on Disqus, users are required to login using the social icons or if you wish to comment as a guest you can tap on the input box labelled _Name_ and then checking the "I'd rather post as a guest" option. You can then start writing comments by clicking on the Text box available and then posting it by clicking on the send button.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625210354/screenshots/disqus_qo2rcs.png" width=60% alt="disqus" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625210354/screenshots/disqus_qo2rcs.png" width=75% alt="disqus" /></p>
 
 **ACTIONS YOU CAN PERFORM AS A MEMBER OF THE GROUP**
 
@@ -188,7 +186,7 @@ After the owner locks the group, clicking on the group from the dashboard or my 
 
 If you are the owner of the group, this will be the interface that you will be presented with:
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625210951/screenshots/owner_view_ozvzz3.png" width=60% alt="owner_view" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625210951/screenshots/owner_view_ozvzz3.png" width=75% alt="owner_view" /></p>
 
 You can also see a simplified instruction on the page itself by clicking on the info icon (<img src='https://res.cloudinary.com/dgfzlpuds/image/upload/v1625212216/screenshots/info_qizjp1.svg' />) next to the group name.
 
@@ -196,7 +194,7 @@ You can also see a simplified instruction on the page itself by clicking on the 
 
 As the owner of the group, it is your responsibility to collect payments from the members of your group or agree on a payment method before purchasing the items. To make your life as the owner easier, we have given you access to the contact information of all members for ease of communication. Once members have paid for their items you can click on the _Paid_ checkbox to indicate that the member has paid you for his/her order. This serves as a reminder for owners as to who has paid/not paid for their items and a way for members to see the progress of the purchase process.
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625212110/screenshots/paid_checker_zsne8d.png" width=60% alt="paid_checker" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625212110/screenshots/paid_checker_zsne8d.png" width=75% alt="paid_checker" /></p>
 
 * **Edit order details**
 
@@ -220,7 +218,7 @@ Once you have passed all the items to the members, you can choose to delete the 
 
 If you are the member of the group, this will be the interface that you will be presented with:
 
-<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625225625/screenshots/member_interface_hmmpdg.png" width=60% alt="member interface" /></p>
+<p align="center"><img src="https://res.cloudinary.com/dgfzlpuds/image/upload/v1625225625/screenshots/member_interface_hmmpdg.png" width=75% alt="member interface" /></p>
 
 As a member of the group, the group locked page serve as a unified view of all the updates that you will need as the owner proceeds with the bulk order. You can check who has paid for their item by looking at the _Paid_ column under the _Items_ table. Once every member of the group has paid for their order, the owner will proceed with the purchase and the _Order Details_ will be updated with the relevant delivery information and meetup instructions. The owner will also upload a screenshot of the purchase to prove that an order has actually been made.
 
