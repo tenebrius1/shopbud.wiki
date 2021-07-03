@@ -1,4 +1,3 @@
-= ShopBud Developer Guide
 :toc:
 :sectnums:
 :imagesdir: images
@@ -43,7 +42,7 @@ NOTE: You can view our complete tech stack https://docs.google.com/document/d/1l
 . Set up the environment variables by following the instructions <<Setting-Env, here>>.
 . To verify that you have installed the dependencies correctly, type `$ python manage.py runserver`. The output should be something like this: 
 +
-image::runserver.png[runserver screenshot]
+image::https://res.cloudinary.com/dgfzlpuds/image/upload/v1625336114/screenshots/runserver_jse9yf.png[runserver screenshot]
 . Open a browser and type http://127.0.0.1:8000 or localhost:8000 to access the development server.
 
 [[Setting-Env]]
