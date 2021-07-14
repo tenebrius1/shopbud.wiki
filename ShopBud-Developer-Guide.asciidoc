@@ -1,4 +1,3 @@
-= ShopBud Developer Guide
 :toc:
 :sectnums:
 :xrefstyle: full
