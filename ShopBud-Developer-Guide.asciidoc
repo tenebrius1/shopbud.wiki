@@ -144,6 +144,14 @@ There are a total of 6 models in usage, which are all labelled in blue in the fi
   - *Verification*
     * Simply click on the link given to activate the account. The link is made via encoding of the `User` object via Base64 encoding and a `Token` object via Django's TokenGenerator.
 
+===== Setting up Email Verification in `.env` file
+
+image::https://res.cloudinary.com/dgfzlpuds/image/upload/v1626248481/screenshots/email_setup_fmfhkk.jpg[Email set up]
+
+Set up `.env` file with the details in the image above. The content/link of the email can be changed in the file accounts/views.py under `register` method.
+
+NOTE: An example of `EMAIL_HOST` is "smtp.gmail.com" for Gmail.
+
   - *Login*
     * For users who already have an account or new users who have completed the activation process, they can proceed to login using their account in the login page
     * The login authentication process is handled using Django's own https://docs.djangoproject.com/en/3.2/topics/auth/[authentication system]
